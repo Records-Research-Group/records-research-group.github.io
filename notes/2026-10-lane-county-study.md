@@ -1,6 +1,11 @@
 # Lane County records accessibility study — October 2026
 
-*Research note. Posted 2026-10-30; updated 2026-11-02. Status: requests in flight.*
+*Research note. Posted 2026-10-30; updated 2026-11-02, 2026-11-23, and 2026-12-07. Status: requests in flight.*
+
+**2026-12-07 update:** the current cross-study snapshot and post-November
+production summary are in the
+[December 7 update](2026-12-records-accessibility-update.html). This page
+remains the October-wave narrative and early fee-waiver record.
 
 ## What this is
 

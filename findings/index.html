@@ -30,7 +30,7 @@
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "creator": {"@type": "Organization", "name": "Records Research Group",
               "url": "https://records-research-group.github.io/"},
-  "dateModified": "2026-11-23",
+  "dateModified": "2026-12-07",
   "isBasedOn": "https://records-research-group.github.io/data/accessibility_scoreboard.csv",
   "distribution": [
     {"@type": "DataDownload", "encodingFormat": "text/csv",
@@ -44,7 +44,7 @@
 <body>
 <p><a href="../index.html">&larr; Records Research Group</a></p>
 <h1>Findings</h1>
-<p class="note">As of 2026-11-23. Each finding pairs the institution's
+<p class="note">As of 2026-12-07. Each finding pairs the institution's
 stated obligation with observed behavior, cites the witness rows in the
 <a href="../scoreboard.html">published request ledger</a>, and states
 explicitly what the evidence does <em>not</em> establish. Nothing here
@@ -62,7 +62,7 @@ index: <a href="../data/findings.csv">findings.csv</a>.</p>
 <tr><td>F5</td><td><a href="#f5">Email channel accepted in law, refused at desks</a></td><td>4 refusals + relay variants</td><td>Documented</td></tr>
 <tr><td>F6</td><td><a href="#f6">Delivery mechanics as friction</a></td><td>1 primary + supporting</td><td>Documented (weakest)</td></tr>
 <tr><td>F7</td><td><a href="#f7">Mass nonresponse; petition layer silent</a></td><td>51 labeled; 18 petition IDs</td><td>Documented; clocks open</td></tr>
-<tr><td>F8</td><td><a href="#f8">Custodianship seams — custody not yet located</a></td><td>2 disclaimers + City pending; rollup pattern</td><td>Documented</td></tr>
+<tr><td>F8</td><td><a href="#f8">Custodianship seams — custody located; performance-record search under challenge</a></td><td>OWRD + EWEB disclaimers; City contract file; completeness challenge pending</td><td>Documented</td></tr>
 </table>
 
 <section class="f" id="f1">
@@ -250,9 +250,9 @@ export at no charge, while the Clerk priced an aggregate-counts
 request at $728.89 — different asks and record classes; the
 comparison demonstrates fee variance across desks, not like-for-like
 pricing of an identical record.</li>
-<li>Waiver record: 23 waiver/reduction requests across the corpus,
-including federal FOIA rows; 2 granted — one under ORS, one under
-federal FOIA — and 5 denied (the denial letters in hand cite the
+<li>Waiver record: 25 waiver/reduction requests across the corpus,
+including federal FOIA rows; 3 granted across ORS and federal FOIA
+rows — and 7 denied (the denial letters in hand cite the
 requester's "plan and ability to distribute the information" under the
 <em>In Defense of Animals v. OHSU</em> discretionary standard),
 remainder pending or mooted by free production.</li>
@@ -375,7 +375,7 @@ lapsed.</dd>
 192.415/192.418: on petition, the DA (county) or Attorney General
 (state) shall issue an order within seven days.</dd>
 <dt>Observed behavior</dt>
-<dd><b>51 rows</b> are labeled nonresponsive as of 2026-11-23 — 50 of
+<dd><b>51 rows</b> are labeled nonresponsive as of 2026-12-07 — 50 of
 the 108 canonical state request rows (46%; desk-level 49 of 106 after
 deduplicating two agencies the enumeration sent twice), plus one
 sheriff in-custody-deaths request. Eighteen petition identifiers are
@@ -390,7 +390,7 @@ send timestamp, recipient address (Lane DA / DOJ petition mailbox),
 and request-body SHA-256 for all 19 filings plus 2 supplements, drawn
 from the send audit log. Any resulting acknowledgments or orders are
 the authoritative evidence for what happened next. The earliest
-petitions' statutory 7-day order clocks have lapsed; as of 2026-11-23
+petitions' statutory 7-day order clocks have lapsed; as of 2026-12-07
 no order has been received on any petition — a narrower observation
 than "the oversight layer did nothing."</dd>
 <dt>Witnesses</dt>
@@ -415,59 +415,118 @@ datum.</dd>
 </section>
 
 <section class="f" id="f8">
-<h2>F8 — Custodianship seams: custody not yet located</h2>
+<h2>F8 — Custodianship seams: custody located; performance-record search under challenge</h2>
 <dl>
 <dt>Claim</dt>
-<dd>The responses received so far have not identified a custodian for
-the requested Millrace records: OWRD reports no responsive records,
-EWEB disclaims ownership and records for the specified items, and the
-City's response remains pending.</dd>
+<dd>Asked at three desks, the Millrace records produced three technically
+accurate answers that together concealed custody: OWRD holds no file
+(low-head dams are not state-regulated), EWEB disclaims ownership,
+and the City — which answered last — holds the record classes asked
+for. The City's contract file documents the custody arc from the 1967
+tri-party agreement through the City's 2018 purchase of the millrace
+and Riverfront Parkway parcel from the University of Oregon for
+$3,718,000. What remains unresolved is whether the City maintains
+post-1977 performance records for the obligations described in the
+agreement; that search scope is now under a written completeness
+challenge.</dd>
 <dt>Stated obligation</dt>
 <dd>ORS 192 obligates custodians of existing records; whether any
 entity bears recordkeeping duties for this structure is not resolved
 by the responses to date.</dd>
 <dt>Observed behavior</dt>
-<dd>The Millrace diversion dam — a functioning low-head structure on
+<dd>
+<p>The Millrace diversion dam — a functioning low-head structure on
 Eugene's millrace — was asked about at three desks. OWRD's dam-safety
 program confirmed low-head dams are not state-regulated: no statutory
 dam named Millrace in Lane County, no inventory or file; an email
 search found zero OWRD↔City/EWEB correspondence on any dam-name
 variant. EWEB's records custodian responded that the utility "does not
 own and has never owned" the canal or diversion dam and stated no
-responsive records for several items. The City request is in flight.
-The structure exists; among the desks asked so far, no custodian has
-been identified.
-A related pattern, researcher-reported: nine of nine "rollup" agencies
-— boards whose spending runs through a parent department — answered
-the vendor-payments ask "no responsive records," even though the
-spending is public under the parent's code. Each answer may be
+responsive records for several items — then, asked for contract
+documents, produced its signed copy of the founding instrument: the
+July 1967 tri-party Millrace Agreement among the City of Eugene, EWEB
+(as the Water Board), and the State Board of Higher Education for the
+University of Oregon. The agreement implements a consulting-engineers
+restoration plan: pumping equipment to restore flow, a maintenance
+fund, cost-sharing, and an energy-exchange account. Its
+operation/maintenance and electricity-exchange provisions run ten
+years, then renew year-to-year only on mutual consent.</p>
+<p>The City's own contract file for the agreement (contract 68-00401,
+released free under PRR-2026-981) documents what the clause became in
+practice. Registered 1968-09-23 under "Millrace agreement," vendor U
+of O, dept PW/POS. On 1989-01-04 the Deputy City Recorder asked the
+PWA contract administrator to clarify an "unclear termination date,"
+warning that absent a response the contract would be listed as
+terminated and inactive; the contract stayed on the register. Later
+review forms — including 2003, 2008, 2009, and 2010 — carry termination
+condition "Perm" and resolve only a new review date. A sibling file in the same
+production shows the contrast: storm-drainage IGA 2003-00215
+(Franklin Blvd–Millrace) was actively extended to 2014 — the register
+does renew agreements that are being performed.</p>
+<p>In April 2018 the register arc ended in purchase: contract
+2018-02015, a Purchase and Sales Agreement under which the City bought
+"the Milrace and Riverfront Parkway… Parcel # 17-03-32-14 Tax Lot
+1100" from the University of Oregon for $3,718,000. The 157-page PDF
+is effectively image-only, but the register abstract and purchase
+instrument identify the parties, parcel, and consideration.</p>
+<p>The City of Eugene is now the located custodian. Under PRR-2026-948
+item 1, Finance produced vendor-payment detail at no charge: six
+purchase-order lines, all charged to project 900631 "Willamette River
+at I-5 Diversion Study" under CAPTL PW Engineering, dominated by
+approximately $104,000 to engineering firm DOWL, Inc. for the current
+diversion study (PO 2610001393, Oct. 2025). The engineering/dam-safety
+portion was estimated at $41.58 after a 25% public-interest reduction;
+the correspondence portion was repriced from $49,108.75 to $648.65
+under written narrowing. Neither deposit has been paid.</p>
+<p>PRR-2026-981 released four contract-register PDFs at no charge:
+1968-00401, 1993-00304, 2003-00215, and 2018-02015. On 2026-12-03 the
+City marked the supplement completed and stated that those already
+released records were the only responsive records. Because the
+released files are contract records rather than post-1977 performance
+records, RRG sent a narrow completeness/search-scope challenge on
+2026-12-07 asking whether Public Works, Parks and Open Space,
+facilities/bridge maintenance, Finance, and utility/energy-accounting
+custodians were searched for annual channel cleaning, City-owned
+bridge maintenance, and the University/EWEB energy-exchange account.
+The challenge does not ask the City to create records and does not
+expand the original request.</p>
+<p>A related pattern, researcher-reported: nine of nine "rollup"
+agencies — boards whose spending runs through a parent department —
+answered the vendor-payments ask "no responsive records," even though
+the spending is public under the parent's code. Each answer may be
 individually accurate; the nine underlying replies and parent-code
 evidence are summarized in the ledger, not reproduced here. A
-contrasting instance shows the working resolution
-path: Lane County's released ESS contract set appeared to skip
-Amendment #2 and four Exhibit C revisions; when asked under ticket
-26-1083 the county certified the released set complete — the gaps were
-unexecuted numbering designations, verifiable against the released
-documents' own replaces-chain. Apparent custody gaps can be
-numbering conventions; only asking distinguishes them.</dd>
+contrasting instance shows the working resolution path: Lane County's
+released ESS contract set appeared to skip Amendment #2 and four
+Exhibit C revisions; when asked under ticket 26-1083 the county
+certified the released set complete — the gaps were unexecuted
+numbering designations, verifiable against the released documents' own
+replaces-chain. Apparent custody gaps can be numbering conventions;
+only asking distinguishes them.</p>
+</dd>
 <dt>Witnesses</dt>
-<dd><a href="../scoreboard.html#rrg-154">RRG-154</a> (EWEB),
+<dd><a href="../scoreboard.html#rrg-154">RRG-154</a> (EWEB — 1967 agreement),
 <a href="../scoreboard.html#rrg-155">RRG-155</a> (OWRD),
-<a href="../scoreboard.html#rrg-153">RRG-153</a> (City, in flight);
-rollup no-records rows e.g.
+<a href="../scoreboard.html#rrg-153">RRG-153</a> /
+<a href="../requests/eugene-prr-2026-948.html">PRR-2026-948 and PRR-2026-981</a>
+(City — located custodian); rollup no-records rows e.g.
 <a href="../scoreboard.html#rrg-80">RRG-80</a>,
 <a href="../scoreboard.html#rrg-81">RRG-81</a>;
 <a href="../requests/lane-county-26-1032.html">#26-1032</a> and
 <a href="../requests/lane-county-26-1083.html">#26-1083</a>
 (ESS set — resolved numbering gap).</dd>
 <dt>What this does not establish</dt>
-<dd>That records were destroyed or that any desk's absence claim is
-false — a "no responsive records" answer is not independently tested
-here, though contradictory records could refute it. Nor does it
-establish that no entity holds recordkeeping obligations — custody may
-exist at a desk not yet asked; the City response is pending.</dd>
+<dd>That records were destroyed, that performance never occurred, or
+that any desk's absence claim is false. The 1967 agreement's renewal
+mechanics and the register's "Perm" reviews do not themselves prove a
+continuing legal obligation. The missing performance-record classes may
+be absent because the work was not documented, because records are held
+under another series or custodian, or because the original search did
+not reach them — the pending completeness response is meant to
+distinguish those possibilities.</dd>
 <dt>Status</dt>
-<dd>Documented; City response pending.</dd>
+<dd>Documented; custody located, contract arc evidenced, and the City's
+search-scope response pending as of 2026-12-07.</dd>
 </dl>
 </section>
 
@@ -527,7 +586,7 @@ which are marked researcher-reported pending publication;
 correspondence metadata (dates, quoted text) is maintained in the
 internal evidence archive and summarized on the request pages.
 Statuses are a dated snapshot — the ledger shows each row's state as
-of 2026-11-23 and updates as correspondence arrives. Internal findings
+of 2026-12-07 and updates as correspondence arrives. Internal findings
 not yet meeting the verification bar are withheld from this page
 rather than published in softened form.</p>
 

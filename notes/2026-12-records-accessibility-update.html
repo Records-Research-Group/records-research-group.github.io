@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Records accessibility study — December 7 update — Records Research Group</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 46rem; margin: 3rem auto;
+         padding: 0 1rem; color: #1a1a1a; line-height: 1.6; }
+  h1 { font-size: 1.45rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #bbb; padding: .35rem .55rem; text-align: left;
+           vertical-align: top; }
+  th { background: #f0f0f0; }
+  td.num { text-align: right; }
+  .note { color: #555; font-size: .95rem; }
+</style>
+</head>
+<body>
+<p><a href="../index.html">&larr; Records Research Group</a></p>
+<h1>Records accessibility study — December 7 update</h1>
+<p class="note">Research note. Posted 2026-12-07. Status: requests and petitions in flight.</p>
+
+<p>This is a compact status update, not a new finding. It brings the
+public narrative level with the request ledger after the 2026-11-23
+publication build.</p>
+
+<h2>Ledger snapshot as of 2026-12-07</h2>
+<table>
+<tr><th>Measure</th><th>Count</th></tr>
+<tr><td>Sent requests in the 166-row ledger</td><td class="num">164</td></tr>
+<tr><td>Distinct agencies, bounce re-sends deduplicated</td><td class="num">129</td></tr>
+<tr><td>Requests with a recorded first response</td><td class="num">77</td></tr>
+<tr><td>Rows marked produced/completed in the scoreboard</td><td class="num">25</td></tr>
+<tr><td>Rows with a recorded numeric fee estimate</td><td class="num">12</td></tr>
+<tr><td>First-recorded fee estimates across those rows</td><td class="num">$5,320.39</td></tr>
+<tr><td>Fees paid</td><td class="num">$0</td></tr>
+<tr><td>Fee waivers/reductions requested</td><td class="num">25</td></tr>
+<tr><td>Waivers/reductions granted</td><td class="num">3</td></tr>
+<tr><td>Waivers/reductions denied</td><td class="num">7</td></tr>
+<tr><td>No-response rows</td><td class="num">51</td></tr>
+<tr><td>Hard bounces / address failures</td><td class="num">13</td></tr>
+<tr><td>Petition identifiers filed</td><td class="num">18 (19 filings)</td></tr>
+<tr><td>Petition orders received</td><td class="num">0</td></tr>
+</table>
+<p>The fee total is a first-recorded-quote measure. Some threads carry
+multiple invoices or revised invoices; the scoreboard's notes column
+identifies the known multi-invoice case rather than adding superseded
+quotes together.</p>
+
+<h2>What changed after the first publication build</h2>
+<ul>
+<li><b>Decoded and post-waiver payment exports arrived.</b> OWRD supplied a
+decoded re-export with program/object title columns at no charge
+(14,358 rows in the working normalized table). The Oregon State Fire
+Marshal produced a 3,958-row vendor export after its fee waiver was
+approved, also at no charge. The Criminal Justice Commission supplied
+a 3,429-row accounts-payable extract at no charge.</li>
+<li><b>The Columbia River Gorge Commission produced a small-agency manual
+workbook.</b> The Commission said it does not use accounting software.
+Its workbook covers FY2024, FY2025, and FY2027-to-date, with 1,368
+nonzero rows totaling $2,262,504.41. It is machine-readable, but it
+lacks fund, department, and payment-document fields. The workbook is
+a useful contrast case: an agency can produce clean Excel and still
+leave the public without the context needed to connect payments to
+accounts, contracts, or decisions.</li>
+<li><b>The Eugene millrace custodianship question substantially
+resolved.</b> The City produced six no-charge purchase-order lines for
+the current diversion-study project and four no-charge
+contract-register PDFs. The contract file includes the 1968 Millrace
+agreement register file, later path/stormwater agreements, and the
+2018 purchase and sale agreement under which the City bought the
+millrace and Riverfront Parkway parcel from the University of Oregon
+for $3,718,000. <a href="../findings/index.html#f8">Finding F8</a> has
+been rewritten accordingly.</li>
+<li><b>The millrace performance-record question remains open.</b> The
+released PRR-2026-981 files are contract records, not visible records
+of post-1977 performance such as annual channel cleaning, City-owned
+bridge maintenance, or the University/EWEB energy-exchange account.
+On 2026-12-07 RRG sent a narrow completeness/search-scope challenge
+asking which custodians and record series were searched. No payment
+was authorized.</li>
+<li><b>The PERS fee posture is narrower but still unpaid.</b> PERS reported
+that its FY2025 payment-level review was complete and that substituting
+a vendor-level summary would not reduce the completed-review fee; its
+lowest stated fee remains $112.50. RRG replied with a count-first /
+top-vendor narrowing question and expressly did not authorize payment
+or additional work.</li>
+<li><b>The working payment corpus grew, but row-level republication remains
+undecided.</b> Internally, the normalized table now holds 230,212 rows
+across 12 agency/record-kind slices. Before publishing row-level data,
+RRG is separating payments from purchase-order lines, checking
+person-payee republication risk, documenting fiscal-year gaps, and
+deciding whether the public dataset should be row-level, aggregated,
+or both.</li>
+</ul>
+
+<h2>Methods caveat now visible in the corpus</h2>
+<p>The canonical wave-2 wording asked for FY2024, FY2025, and the current
+fiscal year to date. Because the current fiscal year is now FY2027,
+several compliant productions contain FY2024, FY2025, and FY2027-to-date
+but no FY2026 rows. That is a request-template artifact, not evidence
+of agency evasion. Future asks need to name FY2026 explicitly.</p>
+
+<h2>What this update does not claim</h2>
+<p>These counts describe this request corpus, not all Oregon records
+practice. A produced-status row can denote a full payment export, a
+small contract file, a completeness certification, or production through
+an existing public link; the per-request row and request page control
+the meaning. No nonresponse count, fee count, or completeness challenge
+here is, standing alone, evidence of bad faith.</p>
+
+<h2>Near-term publication path</h2>
+<ol>
+<li>Keep the scoreboard current as responses arrive.</li>
+<li>Publish the millrace custody update with the corrected F8 analysis.</li>
+<li>Decide the normalized-payments publication format before releasing
+row-level payment data.</li>
+<li>Wait for two interpretive responses before extending the analysis:
+the Department of Administrative Services portal-feed specification
+request and the City of Eugene millrace completeness response.</li>
+<li>Publish the next digest after those responses or at the next monthly
+boundary, whichever comes first.</li>
+</ol>
+
+<p class="note">Machine-readable snapshot:
+<a href="../data/accessibility_scoreboard.csv">accessibility_scoreboard.csv</a>;
+rendered ledger: <a href="../scoreboard.html">accessibility scoreboard</a>.</p>
+</body>
+</html>

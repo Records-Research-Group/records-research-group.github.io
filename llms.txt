@@ -13,9 +13,9 @@
    claim / stated obligation / observed behavior / witnesses /
    what-this-does-not-establish / status, with anchor links
    (#f1..#f8) into the scoreboard rows that witness them.
-2. scoreboard.html — per-request ledger, 163 filed requests across
-   129 distinct agency-name strings, with stable row anchors
-   (#rrg-01..#rrg-165).
+2. scoreboard.html — per-request ledger, 166 rows / 164 sent
+   requests across 129 distinct agencies, with stable row anchors
+   (#rrg-01..#rrg-166).
 3. requests/ — permanent per-request pages for portal-ticketed
    threads: scope, correspondence timeline, fee math, status.
 4. notes/ — longer-form research notes (Lane County study,
@@ -29,6 +29,7 @@
 - https://records-research-group.github.io/scoreboard.html
 - https://records-research-group.github.io/requests/
 - https://records-research-group.github.io/notes/2026-10-lane-county-study.html
+- https://records-research-group.github.io/notes/2026-12-records-accessibility-update.html
 - https://records-research-group.github.io/notes/2026-11-wellpath-57233-contract.html
 - https://records-research-group.github.io/notes/2026-11-lane-county-housing-response-spend.html
 

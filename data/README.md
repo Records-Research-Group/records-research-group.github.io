@@ -35,10 +35,12 @@ in the accompanying
 
 ## `accessibility_scoreboard.csv`
 
-Per-request ledger for the Oregon records accessibility study: 163
-requests filed Oct–Nov 2026 across ~130 bodies (state, county,
-municipal, federal), with first responses, statuses, fees quoted vs
-paid, fee-waiver outcomes (ORS 192.324(5)), and petition filings.
+Per-request ledger for the Oregon records accessibility study: a
+166-row ledger (164 sent requests) filed Oct–Nov 2026, with statuses
+through 2026-12-07, across 129 bodies (state, county, municipal,
+federal), with first responses, statuses, fees quoted vs paid,
+fee-waiver outcomes (ORS 192.324(5)),
+and petition filings.
 Rendered at [`../scoreboard.html`](../scoreboard.html) with stable
 per-row anchors (`#rrg-NN`). Regenerated from the study ledger by
 [`../_build_scoreboard.py`](../_build_scoreboard.py); updated as
@@ -108,4 +110,4 @@ L1–L18; L7 = two distinct petitions) plus 2 supplements: send timestamp,
 recipient address (Lane County DA / Oregon DOJ petition mailbox), and
 request-body SHA-256 per filing. Source: `records_send_audit.jsonl`
 `reply_send` events. The `order_received` column is a dated status
-snapshot (none as of 2026-11-23), not a claim that none will arrive.
+snapshot (none as of 2026-12-07), not a claim that none will arrive.

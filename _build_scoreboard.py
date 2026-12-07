@@ -12,11 +12,12 @@ AI_HUB = Path(r"C:\Users\jesse\Documents\PythonDev\ai-hub")
 SITE = Path(r"C:\Users\jesse\Documents\PythonDev\records-research\records-research-group.github.io")
 LEDGER = AI_HUB / "Artifacts" / "records_requests.csv"
 AGENCIES = json.loads((AI_HUB / "Artifacts" / "data" / "records_agencies.json").read_text(encoding="utf-8"))["agencies"]
-AS_OF = "2026_11_23"
-AS_OF_HUMAN = "2026-11-23"
+AS_OF = "2026_12_07"
+AS_OF_HUMAN = "2026-12-07"
 
 SUBJECT = {
     "vendor_payments": "Vendor payments", "sweep_vendor_payments": "Vendor payments (FY2024–FY2025 + FYTD)",
+    "das_feed_spec": "DAS vendor-feed specification",
     "sweep_vendor_payments_foia": "Vendor payments (FOIA)", "checkbook": "Check register / vendor payments",
     "payroll": "Employee payroll register", "provider_activation": "Provider activation records",
     "contract_docs": "Contract documents", "investigation_files": "Investigation files",
@@ -63,7 +64,14 @@ def last_outcome(notes):
     tags = re.findall(r"resp=[^\[;]+?\[([^\]]+)\]", notes)
     return tags[-1] if tags else ""
 
-def fee(notes):
+FIRST_FEE_TOTAL_OVERRIDE = {
+    "70": "112.50",
+    "153": "41.58",
+}
+
+def fee(notes, rid=""):
+    if rid in FIRST_FEE_TOTAL_OVERRIDE:
+        return FIRST_FEE_TOTAL_OVERRIDE[rid]
     m = re.search(r"(?:fee-quote|invoice|estimate|fee-flex|INV-?\d)[^\n$;]*\$([\d,]+\.?\d*)", notes)
     if m:
         return m.group(1)
@@ -87,7 +95,7 @@ TAG_LABEL = [
     ("no-responsive-records", "No responsive records (per desk)"),
     ("no-records", "No responsive records (per desk)"),
     ("production-redirect", "Produced via transparency link"),
-    ("production", "Produced"), ("delivery", "Produced"), ("completed", "Completed"),
+    ("production", "Produced"), ("delivery", "Produced"), ("completion", "Completed"), ("completed", "Completed"),
     ("portal-redirect", "Portal redirect"), ("portal-steer", "Channel-switch letter"),
     ("redirect", "Redirected"), ("fee-quote", "Fee estimate issued"),
     ("invoice", "Fee estimate issued"), ("waiver-denied", "Fee waiver denied"),
@@ -137,7 +145,9 @@ def status_of(row, notes):
     lead = ""
     if produced:
         lead = "Produced"
-    elif "fee-quote" in n or "invoice" in n or "estimate" in n:
+    elif "[waiver-granted" in n.lower():
+        lead = "Fee waiver granted"
+    elif "fee-quote" in n or "invoice" in n:
         lead = "Fee estimate issued"
     else:
         lead = clean_tag(tag)
@@ -175,7 +185,7 @@ for r in rows:
     if produced := re.search(r"\bProduced\b", status): produced_n += 1
     if "Nonresponse past" in status or "nonresponsive per" in status: nonresp_n += 1
     if "Bounced" in status: bounce_n += 1
-    fee_amt = fee(notes)
+    fee_amt = fee(notes, rid)
     if fee_amt:
         fee_n += 1
         fee_total += float(fee_amt.replace(",", ""))
@@ -189,7 +199,11 @@ for r in rows:
     for p in re.findall(r"petition_(L\d+)", notes):
         petitions.add(p)
     note_short = ""
-    if "millrace" in tmpl.lower(): note_short = "Millrace dam thread"
+    if "millrace" in tmpl.lower():
+        note_short = "Millrace dam thread"
+        if rid == "153":
+            note_short += ("; multiple invoice lines (INV-1/INV-3) "
+                           "tracked on request page")
     out.append({
         "ref": f"RRG-{int(rid):02d}" if rid.isdigit() and int(rid) < 100 else f"RRG-{rid}",
         "agency": agency_name(agency), "portal_ticket": ticket,
@@ -266,8 +280,8 @@ accessibility study</a>.</p>
 <tr><td>Distinct agencies (bounce re-sends deduplicated)</td><td class="num">{ag_n}</td></tr>
 <tr><td>Requests with a recorded first response (excl. bounces)</td><td class="num">{first_resp_n} of {sent_n}</td></tr>
 <tr><td>Canonical state sweep rows (identical vendor-payments ask)</td><td class="num">{canon_n} rows / {canon_desks} distinct desks</td></tr>
-<tr><td>Rows produced-status</td><td class="num">{produced_n} (19 record sets + 1 completeness certification)</td></tr>
-<tr><td>Requests with recorded numeric estimates</td><td class="num">{fee_n} — ${fee_total:,.2f} initial quotes (RRG-13 later revised to $207.90 → $5,059.51 latest view)</td></tr>
+<tr><td>Rows produced-status</td><td class="num">{produced_n}</td></tr>
+<tr><td>Requests with recorded numeric estimates</td><td class="num">{fee_n} — ${fee_total:,.2f} first-recorded quotes</td></tr>
 <tr><td>Fees paid to date</td><td class="num">$0</td></tr>
 <tr><td>Fee waivers/reductions requested (ORS 192.324(5) + federal FOIA rows)</td><td class="num">{waivers['req']}</td></tr>
 <tr><td>&nbsp;&nbsp;— granted (incl. federal FOIA)</td><td class="num">{waivers['granted']}</td></tr>
@@ -282,6 +296,7 @@ accessibility study</a>.</p>
 <tr><th>Status label</th><th>Meaning</th></tr>
 <tr><td>Produced / Completed</td><td>Records delivered (any format); row may remain open on follow-ups</td></tr>
 <tr><td>Fee estimate issued</td><td>Priced, unpaid — open while the pay-or-close clock runs</td></tr>
+<tr><td>Fee waiver granted</td><td>Estimate voided or reduced to no charge; production pending unless separately produced</td></tr>
 <tr><td>Portal redirect / Channel-switch letter</td><td>Desk demands or steers to a portal channel; request posture preserved</td></tr>
 <tr><td>No responsive records (per desk)</td><td>Desk reports a null set — unfalsifiable from outside, logged as stated</td></tr>
 <tr><td>Nonresponse past ORS 192.324 ack window — logged</td><td>No acknowledgment inside the statutory window; logged 2026-11-20</td></tr>
@@ -309,8 +324,10 @@ response rights</a>).</p>
 (dates, fee breakdowns, petition texts) is maintained in the study's
 request ledger. Identical wave-2 state requests use one canonical ask
 (vendor payments FY2024–FY2025 + FYTD); federal requests use the FOIA
-variant. Fees paid remain $0 — every fee event to date has been met
-with waiver pressure or narrowing rather than payment.</p>
+variant. The fee column is the first numeric estimate recorded on a
+thread; multi-invoice threads are annotated separately. Fees paid
+remain $0 — every fee event to date has been met with waiver pressure
+or narrowing rather than payment.</p>
 </body>
 </html>
 '''
