@@ -5,7 +5,15 @@
 <link>https://records-research-group.github.io/</link>
 <description>Public-records accessibility research — Oregon administrative and financial records. Findings, derived datasets, and the request/response record itself, free at the point of access (CC0).</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 18:00:00 -0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 18:00:00 -0800</lastBuildDate>
+
+<item>
+<title>Finding F9: ODOE's produced register reconciles to 12–28% of its own portal totals</title>
+<link>https://records-research-group.github.io/findings/index.html#f9</link>
+<guid>https://records-research-group.github.io/findings/index.html#f9</guid>
+<pubDate>Wed, 16 Dec 2026 18:00:00 -0800</pubDate>
+<description>Department of Energy's corrected payment register ($23.43M, FY2024-26) covers 12-28% of the agency's transparency-portal totals ($117.6M same period), with payee absences in both directions — a ~$12.5M/yr Treasury disbursement and ~$6.5M/yr weatherization-rebate channel portal-only; a $684,596 Forest Grove payment register-only. Both extracts + decomposition published at data/reconciliation/odoe_fy2024_2026/. Scoreboard refreshed to 2026-12-16.</description>
+</item>
 
 <item>
 <title>Records accessibility study — December 7 update</title>

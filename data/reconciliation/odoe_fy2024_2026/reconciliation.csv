@@ -1,0 +1,19 @@
+component,n,count_unit,signed_amount_usd,basis
+register_fy2024_total,1197,source_row,4693382.65,"agency register rows, FY by Effective Date (Batch Date fallback)"
+portal_fy2024_total,519,source_row,38965419.98,data.oregon.gov y9g9-xsxs agency=330 fiscal_year
+gap_fy2024_register_minus_portal,,,-34272037.33,register_total - portal_total
+component_fy2024_register_only_payees,70,payee_key,3964699.01,payees in register extract absent from portal extract
+component_fy2024_portal_only_payees,297,payee_key,-22927448.1,payees in portal extract absent from register extract
+component_fy2024_shared_net_delta,19,payee_key,-15309288.24,sum(register - portal) over payee keys present in both
+register_fy2025_total,1369,source_row,7912481.62,"agency register rows, FY by Effective Date (Batch Date fallback)"
+portal_fy2025_total,550,source_row,40319950.61,data.oregon.gov y9g9-xsxs agency=330 fiscal_year
+gap_fy2025_register_minus_portal,,,-32407468.99,register_total - portal_total
+component_fy2025_register_only_payees,96,payee_key,5773402.53,payees in register extract absent from portal extract
+component_fy2025_portal_only_payees,273,payee_key,-23764029.09,payees in portal extract absent from register extract
+component_fy2025_shared_net_delta,41,payee_key,-14416842.43,sum(register - portal) over payee keys present in both
+register_fy2026_total,1373,source_row,10827755.4,"agency register rows, FY by Effective Date (Batch Date fallback)"
+portal_fy2026_total,503,source_row,38359957.17,data.oregon.gov y9g9-xsxs agency=330 fiscal_year
+gap_fy2026_register_minus_portal,,,-27532201.77,register_total - portal_total
+component_fy2026_register_only_payees,77,payee_key,6743998.82,payees in register extract absent from portal extract
+component_fy2026_portal_only_payees,275,payee_key,-20488997.06,payees in portal extract absent from register extract
+component_fy2026_shared_net_delta,36,payee_key,-13787203.53,sum(register - portal) over payee keys present in both

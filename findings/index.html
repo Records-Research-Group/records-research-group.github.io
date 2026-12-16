@@ -44,7 +44,7 @@
 <body>
 <p><a href="../index.html">&larr; Records Research Group</a></p>
 <h1>Findings</h1>
-<p class="note">As of 2026-12-07. Each finding pairs the institution's
+<p class="note">As of 2026-12-16. Each finding pairs the institution's
 stated obligation with observed behavior, cites the witness rows in the
 <a href="../scoreboard.html">published request ledger</a>, and states
 explicitly what the evidence does <em>not</em> establish. Nothing here
@@ -63,6 +63,7 @@ index: <a href="../data/findings.csv">findings.csv</a>.</p>
 <tr><td>F6</td><td><a href="#f6">Delivery mechanics as friction</a></td><td>1 primary + supporting</td><td>Documented (weakest)</td></tr>
 <tr><td>F7</td><td><a href="#f7">Mass nonresponse; petition layer silent</a></td><td>51 labeled; 18 petition IDs</td><td>Documented; clocks open</td></tr>
 <tr><td>F8</td><td><a href="#f8">Custodianship seams — custody located; performance-record search under challenge</a></td><td>OWRD + EWEB disclaimers; City contract file; completeness challenge pending</td><td>Documented</td></tr>
+<tr><td>F9</td><td><a href="#f9">Produced register reconciles to 12–28% of the agency's own portal totals (ODOE)</a></td><td>3 fiscal years; two-direction payee absences verified</td><td>Documented; instrument-scope answer pending</td></tr>
 </table>
 
 <section class="f" id="f1">
@@ -410,7 +411,10 @@ whose statutory clocks have run.</dd>
 <dd>Documented; filings transmission-evidenced via
 <a href="../data/petition_transmissions.csv">petition_transmissions.csv</a>;
 order clocks remain open. Each lapsed clock is itself a scorecard
-datum.</dd>
+datum. Update 2026-12-16: labeled row
+<a href="../scoreboard.html#rrg-34">RRG-34</a> (ODOE) produced a
+corrected register after the nonresponse window — see
+<a href="#f9">F9</a>; the labeling event stands as recorded.</dd>
 </dl>
 </section>
 
@@ -527,6 +531,69 @@ distinguish those possibilities.</dd>
 <dt>Status</dt>
 <dd>Documented; custody located, contract arc evidenced, and the City's
 search-scope response pending as of 2026-12-07.</dd>
+</dl>
+</section>
+
+<section class="f" id="f9">
+<h2>F9 — Produced register reconciles to 12–28% of the agency's own portal totals (ODOE)</h2>
+<dl>
+<dt>Claim</dt>
+<dd>The register the Department of Energy produced in answer to the
+canonical vendor-payments request carries 12–28% of the dollars the
+same agency self-reports on the state's transparency portal for the
+same fiscal years — and each surface names payees the other does not
+contain. Identical request, two public surfaces, neither complete
+against the other.</dd>
+<dt>Stated obligation</dt>
+<dd>ORS 192.329/192.324: the response must include the requested
+records in the agency's custody, produced within a reasonable time.
+The transparency portal is the agency's own proactive expenditure
+disclosure; the register is what a requester actually receives for
+"all vendor payments."</dd>
+<dt>Observed behavior</dt>
+<dd>The corrected register (RRG-34, 3,939 rows, $23.43M — produced
+2026-12-16 after the agency acknowledged sending the wrong first
+attachment) totals $4.69M / $7.91M / $10.83M across FY2024–FY2026,
+against portal figures of $38.97M / $40.32M / $38.36M for the same
+agency code — 12.0%, 19.6%, and 28.2% respectively. The divergence
+runs both directions: the portal carries a ~$12.5M/yr OREGON STATE
+TREASURY disbursement class and a ~$6.5M/yr weatherization-rebate
+contractor class with zero register rows (an entire
+program-disbursement channel the register does not contain), while
+the register carries $684,596 to the CITY OF FOREST GROVE (June 2026)
+with zero portal rows. 845 portal payee keys and 243 register payee
+keys are unmatched across the three years; 96 shared keys carry
+nonzero deltas. Separately, 433 register rows ($2.81M — ~12% of
+register dollars) carry no vendor field at all, reconcilable only at
+the total level.</dd>
+<dt>Witnesses</dt>
+<dd><a href="../scoreboard.html#rrg-34">RRG-34</a> (ODOE production —
+first response arrived after the ORS 192.324 acknowledgment window
+had already been logged as a nonresponse; see F7). Both extracts, the
+payee-level decomposition, and deterministic matching rules published
+at
+<a href="../data/reconciliation/odoe_fy2024_2026/">data/reconciliation/odoe_fy2024_2026/</a>;
+single-file snapshot:
+<a href="../data/reconciliation/odoe_fy2024_2026/RRG_F9_VERIFICATION_PACKET.md">RRG_F9_VERIFICATION_PACKET.md</a>.</dd>
+<dt>What this does not establish</dt>
+<dd>That either figure is incorrect — the register may carry an
+intended instrument scope (e.g., vendor payments excluding
+pass-through or program disbursements) and the portal may aggregate
+from a broader feeder set; the precise mechanism is knowable only
+from the export's query definition and the portal feed specification.
+What is established is the divergence itself: a requester asking for
+all vendor payments FY2024–FYTD received a register covering ~$23.4M
+while the same agency publicly reports ~$117.6M over the same period,
+and cannot tell which universe the production represents without
+asking. This is the inverting case of the F3 divergence class —
+production <em>smaller</em> than the portal — not observed at OWRD or
+DSL, where productions exceeded portal totals.</dd>
+<dt>Status</dt>
+<dd>Documented; inputs, decomposition, and matching rules published.
+An instrument-scope question (which document classes the export
+covers, plus the FY2027-to-date extension the original ask included)
+is pending on the request thread as of 2026-12-16; the answer will be
+appended here.</dd>
 </dl>
 </section>
 

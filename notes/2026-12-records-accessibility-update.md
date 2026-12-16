@@ -103,3 +103,28 @@ here is, standing alone, evidence of bad faith.
    request and the City of Eugene millrace completeness response.
 5. Publish the next digest after those responses or at the next monthly
    boundary, whichever comes first.
+
+## 2026-12-16 update — ODOE reconciliation gap (F9)
+
+The Department of Energy acknowledged its first attachment was the
+wrong workbook and produced the corrected register (3,939 rows,
+$23,433,619.67, FY2024–FY2026). Reconciled against the agency's own
+transparency-portal totals ($38.97M / $40.32M / $38.36M for the same
+three fiscal years), the produced register covers only 12–28% — and
+the gap runs both directions: the portal carries a ~$12.5M/yr State
+Treasury disbursement and a ~$6.5M/yr weatherization-rebate contractor
+class with zero register rows, while the register's $684,596 payment
+to the City of Forest Grove has zero portal rows. Published as finding
+F9 with both extracts, the payee-level decomposition, and
+deterministic matching rules at
+`data/reconciliation/odoe_fy2024_2026/`. An instrument-scope question
+and the FY2027-to-date extension are pending on the request thread.
+
+Same mail run: the Board of Pharmacy FY24-backfilled register (1,433
+rows, $4.54M) was absorbed into the normalized corpus (now 235,370
+rows across 12 agencies); Oregon PERS confirmed closure with its
+2,374-row report unreleased behind the $112.50 fee floor; Eugene SD 4J
+acknowledged under ORS 192.324(2); and the City of Eugene corrected a
+"3h" typo — 6h controls on millrace INV-1 ($266.11 after the 20%
+public-interest reduction). The scoreboard snapshot now dates
+2026-12-16.

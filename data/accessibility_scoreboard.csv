@@ -1,4 +1,4 @@
-ref,agency,portal_ticket,subject,filed,first_response,status_as_of_2026_12_07,fee_quoted_usd,fee_paid_usd,waiver_requested,waiver_outcome,notes
+ref,agency,portal_ticket,subject,filed,first_response,status_as_of_2026_12_16,fee_quoted_usd,fee_paid_usd,waiver_requested,waiver_outcome,notes
 RRG-01,Oregon Department of Human Services â€” Public Records Unit,,Vendor payments,2026-10-26,2026-10-26,Acknowledged/responded; petition to DA/AG filed,,0,n,n/a,
 RRG-02,Oregon Department of Human Services â€” Public Records Unit,,Provider activation records,2026-10-26,2026-10-26,Acknowledged/responded,,0,n,n/a,
 RRG-03,Oregon Department of Human Services â€” Public Records Unit,,Vendor payments,2026-10-26,,petition to DA/AG filed,,0,n,n/a,
@@ -20,7 +20,7 @@ RRG-18,Oregon Department of Human Services â€” Public Records Unit,,Check r
 RRG-19,Oregon Department of Human Services â€” Public Records Unit,,Employee payroll register,2026-10-26,2026-10-26,Acknowledged/responded,,0,n,n/a,
 RRG-20,Oregon Government Ethics Commission,,Program statistics,2026-10-26,2026-10-26,Acknowledged/responded,,0,n,n/a,
 RRG-21,Lane County Clerk,26-975,Voter-registration record review (deceased registrant),2026-10-26,2026-10-26,Fee estimate issued; petition to DA/AG filed,92.22,0,y,denied 2026-11-12,
-RRG-22,Lane County,,Jail census + bookings/releases,2026-11-03,2026-11-04,Produced,,0,n,n/a,
+RRG-22,Lane County,,Jail census + bookings/releases,2026-11-03,2026-11-04,Portal redirect — LCSO Records Supervisor B.Hall -> govQA portal ask,,0,n,n/a,
 RRG-23,City of Eugene,PRR-2026-926,Check register / vendor payments,2026-11-03,2026-11-04,Produced,"2,217.60",0,y,moot,
 RRG-24,Oregon Department of Human Services â€” Public Records Unit,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-05,"Redirected — submit-via-webform boilerplate, no ask; holding per wave-1 precedent, ODHS chann; petition to DA/AG filed",,0,n,n/a,
 RRG-25,Oregon Government Ethics Commission,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
@@ -32,7 +32,7 @@ RRG-30,Chiropractic Examiners Board,,Vendor payments (FY2024–FY2025 + FYTD),20
 RRG-31,Consumer and Business Services,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — DA/AG petition filed,,0,n,n/a,
 RRG-32,Department of State Lands,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Bounced — re-sent as RRG-66,,0,n,n/a,
 RRG-33,Education,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — DA/AG petition filed,,0,n,n/a,
-RRG-34,Energy,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
+RRG-34,Energy,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-12-11,Produced — after nonresponse window,,0,n,n/a,
 RRG-35,Environmental Quality,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-06,Produced,,0,y,moot,
 RRG-36,Fish and Wildlife,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — DA/AG petition filed,,0,n,n/a,
 RRG-37,Forestry Department,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — DA/AG petition filed,,0,n,n/a,
@@ -53,11 +53,11 @@ RRG-51,Oregon Medical Board,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04
 RRG-52,Oregon Parks and Recreation,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-04,Portal redirect — repeats NextRequest/mail-only after freshdesk had already ticketed our email rep; petition to DA/AG filed,,0,n,n/a,
 RRG-53,Oregon State Fire Marshal,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-05,Produced,,0,y,granted,
 RRG-54,Oregon State Police,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-06,"Redirected — OSP web-form ask (forms.osp.oregon.gov), one-liner; email-channel reply sent 202",,0,n,n/a,
-RRG-55,PERS,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-05,Fee estimate issued,112.50,0,y,denied,
+RRG-55,PERS,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-05,Closed by agency — unreleased,112.50,0,y,denied,
 RRG-56,Public Defense Services Commission,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-57,Real Estate Agency,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-58,Revenue,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — DA/AG petition filed,,0,n,n/a,
-RRG-59,State Board Pharmacy,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-10,"Acknowledged — delayed — still in process, follow-up promised by EOD 12/07/2026; no reply needed",,0,n,n/a,
+RRG-59,State Board Pharmacy,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-10,Produced (partial),,0,n,n/a,
 RRG-60,State Library of Oregon,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-61,Travel Information Council,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-62,Travel Oregon,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
@@ -151,17 +151,17 @@ RRG-149,Lane County,,In-custody death records,,,Withdrawn (superseded by duplica
 RRG-150,Lane County,26-1042,Contract documents,2026-11-12,2026-11-13,Produced,,0,n,n/a,
 RRG-151,Lane County,26-1032,Contract documents,2026-11-10,2026-11-10,Produced,,0,n,n/a,
 RRG-152,Lane County,26-1055,ESS Navigation Center procurement file,2026-11-16,2026-11-16,Channel-switch letter,,0,n,n/a,
-RRG-153,City of Eugene,PRR-2026-948,Millrace diversion dam records,2026-11-13,2026-11-13,Produced,41.58,0,y,denied 2026-11-24,Millrace dam thread; multiple invoice lines (INV-1/INV-3) tracked on request page
+RRG-153,City of Eugene,PRR-2026-948,Millrace diversion dam records,2026-11-13,2026-11-13,Produced,266.11,0,y,denied 2026-11-24,Millrace dam thread; multiple invoice lines (INV-1/INV-3) tracked on request page
 RRG-154,Eugene Water & Electric Board,,Millrace diversion dam records,2026-11-13,2026-11-17,Produced,,0,y,moot,Millrace dam thread
 RRG-155,Water Resources Department,,Millrace diversion dam records,2026-11-13,2026-11-16,No responsive records (per desk) — OWRD dam-safety confirms low-head dams NOT state-regulated — no inventory/file; ,,0,n,n/a,Millrace dam thread
 RRG-156,Eugene Police Department,,EPD copper-theft case file,2026-11-16,,Sent — awaiting response,,0,n,n/a,
 RRG-157,Eugene Police Department,,CLCC 911 carrier outage records,2026-11-17,,Sent — awaiting response,,0,n,n/a,
 RRG-158,Federal Communications Commission,,FCC outage filings,2026-11-18,,Sent — awaiting response,,0,n,n/a,
-RRG-159,Eugene Water & Electric Board,,EWEB storm outage records,2026-11-19,2026-11-20,"Acknowledged — receipt confirmed by M. Conley, Enterprise Risk Management — processing begun, w",,0,n,n/a,
+RRG-159,Eugene Water & Electric Board,,EWEB storm outage records,2026-11-19,2026-11-20,Produced,,0,n,n/a,
 RRG-160,Health Authority,,OHA ADHD claims aggregates,2026-11-19,,Sent — awaiting response,,0,n,n/a,
 RRG-161,Health Authority,,OHA BHRN Lane County grant detail,2026-11-19,,Sent — awaiting response,,0,n,n/a,
 RRG-162,Health Authority,,OHA BH provider enrollment,2026-11-19,,Sent — awaiting response,,0,n,n/a,
-RRG-163,Eugene School District 4J,,4J Medicaid/SPED claiming,,,Drafted — not yet sent,,0,n,n/a,
+RRG-163,Eugene School District 4J,,4J Medicaid/SPED claiming,2026-12-09,2026-12-16,Acknowledged — ORS 192.324(2) receipt confirmed; actual-cost charges apply beyond 30 min; detai,,0,n,n/a,
 RRG-164,"Administrative Services, Department of",,Vendor payments (FY2024–FY2025 + FYTD),2026-11-16,,Sent — awaiting response,,0,n,n/a,
 RRG-165,Lane County,26-1083,Contract documents,2026-11-19,2026-11-20,Produced,,0,y,moot,
 RRG-166,"Administrative Services, Department of",,DAS vendor-feed specification,2026-11-23,,Sent — awaiting response,,0,n,n/a,

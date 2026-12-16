@@ -12,8 +12,8 @@ AI_HUB = Path(r"C:\Users\jesse\Documents\PythonDev\ai-hub")
 SITE = Path(r"C:\Users\jesse\Documents\PythonDev\records-research\records-research-group.github.io")
 LEDGER = AI_HUB / "Artifacts" / "records_requests.csv"
 AGENCIES = json.loads((AI_HUB / "Artifacts" / "data" / "records_agencies.json").read_text(encoding="utf-8"))["agencies"]
-AS_OF = "2026_12_07"
-AS_OF_HUMAN = "2026-12-07"
+AS_OF = "2026_12_16"
+AS_OF_HUMAN = "2026-12-16"
 
 SUBJECT = {
     "vendor_payments": "Vendor payments", "sweep_vendor_payments": "Vendor payments (FY2024–FY2025 + FYTD)",
@@ -66,7 +66,7 @@ def last_outcome(notes):
 
 FIRST_FEE_TOTAL_OVERRIDE = {
     "70": "112.50",
-    "153": "41.58",
+    "153": "266.11",
 }
 
 def fee(notes, rid=""):
@@ -96,6 +96,8 @@ TAG_LABEL = [
     ("no-records", "No responsive records (per desk)"),
     ("production-redirect", "Produced via transparency link"),
     ("production", "Produced"), ("delivery", "Produced"), ("completion", "Completed"), ("completed", "Completed"),
+    ("closure-confirmed", "Closed by agency — unreleased"),
+    ("corrected production", "Produced (corrected)"), ("partial production", "Produced (partial)"),
     ("portal-redirect", "Portal redirect"), ("portal-steer", "Channel-switch letter"),
     ("redirect", "Redirected"), ("fee-quote", "Fee estimate issued"),
     ("invoice", "Fee estimate issued"), ("waiver-denied", "Fee waiver denied"),
@@ -134,6 +136,8 @@ def status_of(row, notes):
     if "nonresponse-finding" in n:
         if "delivery unverified" in n:
             return "No response on file (send-desk delivery unverified)", tag
+        if re.search(r"\[production|\[delivery|\[completed|_released\.eml|\[produced|\[corrected production|\[partial production", n):
+            return "Produced — after nonresponse window", tag
         if "petition_L" in n:
             return "Nonresponse past ORS 192.324 ack window — DA/AG petition filed", tag
         return "Nonresponse past ORS 192.324 ack window — logged", tag
@@ -141,10 +145,14 @@ def status_of(row, notes):
         return "Withdrawn (superseded by duplicate filing)", tag
     if st in ("drafted", "scheduled"):
         return f"{st.capitalize()} — not yet sent", tag
-    produced = re.search(r"\[production|\[delivery|\[completed|production-complete|production-attachment|_released\.eml|PRODUCTION|\[produced", n)
+    produced = re.search(r"\[production|\[delivery|\[completed|production-complete|production-attachment|_released\.eml|PRODUCTION|\[produced|\[corrected production", n)
     lead = ""
-    if produced:
+    if "closure-confirmed" in n:
+        lead = "Closed by agency — unreleased"
+    elif produced:
         lead = "Produced"
+    elif "[partial production" in n:
+        lead = "Produced (partial)"
     elif "[waiver-granted" in n.lower():
         lead = "Fee waiver granted"
     elif "fee-quote" in n or "invoice" in n:
@@ -243,6 +251,9 @@ canon_desks = canon_n - 2  # two agencies sent the canonical ask twice (OGEC 25/
 canon_nr = sum(1 for r in canon_rows
                if "nonresponse-finding" in (r.get("notes") or "") and "delivery unverified" not in r["notes"])
 canon_nr_desks = canon_nr - 1  # the OGEC duplicate pair is one desk
+nr_since_prod = sum(1 for r in rows
+                    if "nonresponse-finding" in (r.get("notes") or "")
+                    and re.search(r"\[production|\[delivery|\[completed|_released\.eml|\[produced|\[corrected production|\[partial production", r.get("notes") or ""))
 html = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -286,7 +297,7 @@ accessibility study</a>.</p>
 <tr><td>Fee waivers/reductions requested (ORS 192.324(5) + federal FOIA rows)</td><td class="num">{waivers['req']}</td></tr>
 <tr><td>&nbsp;&nbsp;— granted (incl. federal FOIA)</td><td class="num">{waivers['granted']}</td></tr>
 <tr><td>&nbsp;&nbsp;— denied</td><td class="num">{waivers['denied']}</td></tr>
-<tr><td>Nonresponses past ORS ack window — logged or petitioned</td><td class="num">{nonresp_n} rows ({canon_nr} of {canon_n} canonical rows = {canon_nr/canon_n:.1%}; desk-level {canon_nr_desks} of {canon_desks} = {canon_nr_desks/canon_desks:.1%})</td></tr>
+<tr><td>Nonresponses past ORS ack window — logged or petitioned</td><td class="num">{nonresp_n} rows currently ({canon_nr} ever labeled of {canon_n} canonical rows = {canon_nr/canon_n:.1%}; desk-level {canon_nr_desks} of {canon_desks} = {canon_nr_desks/canon_desks:.1%}{f"; {nr_since_prod} labeled row{'s' if nr_since_prod != 1 else ''} since produced" if nr_since_prod else ""})</td></tr>
 <tr><td>Petitions for review (ORS 192.415 / AG)</td><td class="num">{len(petitions)} identifiers / 19 logged filings</td></tr>
 <tr><td>Bounced sends (incl. rows later re-sent)</td><td class="num">{bounce_n}</td></tr>
 </table>
