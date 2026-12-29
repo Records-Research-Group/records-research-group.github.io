@@ -5,7 +5,15 @@
 <link>https://records-research-group.github.io/</link>
 <description>Public-records accessibility research — Oregon administrative and financial records. Findings, derived datasets, and the request/response record itself, free at the point of access (CC0).</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 16 Dec 2026 18:00:00 -0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 21:30:00 -0800</lastBuildDate>
+
+<item>
+<title>F9 addendum: ODOE FY2027-YTD register received — reconciliation gap confirmed structural</title>
+<link>https://records-research-group.github.io/findings/index.html#f9</link>
+<guid>https://records-research-group.github.io/data/reconciliation/odoe_fy2027_ytd/</guid>
+<pubDate>Mon, 28 Dec 2026 21:30:00 -0800</pubDate>
+<description>ODOE's FY2027-to-date extension register (607 rows, $8.12M through Dec 22) arrives: same export shape, same missing instrument classes — the 12–28% register-vs-portal gap is structural, not timing. Cumulative produced coverage $31.56M. Also: City of Eugene millrace completeness item closed — item 3 withdrawn after the $133.06 existence-research estimate held through three narrowing rounds. Scoreboard refreshed to 2026-12-28.</description>
+</item>
 
 <item>
 <title>Finding F9: ODOE's produced register reconciles to 12–28% of its own portal totals</title>

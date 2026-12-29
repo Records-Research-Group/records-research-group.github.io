@@ -30,7 +30,7 @@
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "creator": {"@type": "Organization", "name": "Records Research Group",
               "url": "https://records-research-group.github.io/"},
-  "dateModified": "2026-12-07",
+  "dateModified": "2026-12-28",
   "isBasedOn": "https://records-research-group.github.io/data/accessibility_scoreboard.csv",
   "distribution": [
     {"@type": "DataDownload", "encodingFormat": "text/csv",
@@ -44,7 +44,7 @@
 <body>
 <p><a href="../index.html">&larr; Records Research Group</a></p>
 <h1>Findings</h1>
-<p class="note">As of 2026-12-16. Each finding pairs the institution's
+<p class="note">As of 2026-12-28. Each finding pairs the institution's
 stated obligation with observed behavior, cites the witness rows in the
 <a href="../scoreboard.html">published request ledger</a>, and states
 explicitly what the evidence does <em>not</em> establish. Nothing here
@@ -62,8 +62,8 @@ index: <a href="../data/findings.csv">findings.csv</a>.</p>
 <tr><td>F5</td><td><a href="#f5">Email channel accepted in law, refused at desks</a></td><td>4 refusals + relay variants</td><td>Documented</td></tr>
 <tr><td>F6</td><td><a href="#f6">Delivery mechanics as friction</a></td><td>1 primary + supporting</td><td>Documented (weakest)</td></tr>
 <tr><td>F7</td><td><a href="#f7">Mass nonresponse; petition layer silent</a></td><td>51 labeled; 18 petition IDs</td><td>Documented; clocks open</td></tr>
-<tr><td>F8</td><td><a href="#f8">Custodianship seams — custody located; performance-record search under challenge</a></td><td>OWRD + EWEB disclaimers; City contract file; completeness challenge pending</td><td>Documented</td></tr>
-<tr><td>F9</td><td><a href="#f9">Produced register reconciles to 12–28% of the agency's own portal totals (ODOE)</a></td><td>3 fiscal years; two-direction payee absences verified</td><td>Documented; instrument-scope answer pending</td></tr>
+<tr><td>F8</td><td><a href="#f8">Custodianship seams — custody located; performance-record search under challenge</a></td><td>OWRD + EWEB disclaimers; City contract file; completeness item closed — withdrawn</td><td>Documented</td></tr>
+<tr><td>F9</td><td><a href="#f9">Produced register reconciles to 12–28% of the agency's own portal totals (ODOE)</a></td><td>4 fiscal-year registers; two-direction payee absences verified</td><td>Documented; FY27-YTD register received — gap structural</td></tr>
 </table>
 
 <section class="f" id="f1">
@@ -526,11 +526,18 @@ mechanics and the register's "Perm" reviews do not themselves prove a
 continuing legal obligation. The missing performance-record classes may
 be absent because the work was not documented, because records are held
 under another series or custodian, or because the original search did
-not reach them — the pending completeness response is meant to
-distinguish those possibilities.</dd>
+not reach them — the completeness response was meant to distinguish
+those possibilities; it closed unresolved on 2026-12-28 when the
+existence-research charge was declined rather than paid.</dd>
 <dt>Status</dt>
-<dd>Documented; custody located, contract arc evidenced, and the City's
-search-scope response pending as of 2026-12-07.</dd>
+<dd>Documented; custody located, contract arc evidenced. The City
+completeness item closed 2026-12-28: the City held a $133.06
+existence-research estimate through three narrowing rounds — and
+confirmed no record count was possible without performing the priced
+search — so the item-3 charge was declined, the item withdrawn, and
+closure of PRR-2026-981 requested. The distinction between
+not-documented, elsewhere-held, and unreached records therefore
+remains open, recorded as the fee-floor datum it resolved as.</dd>
 </dl>
 </section>
 
@@ -574,7 +581,9 @@ payee-level decomposition, and deterministic matching rules published
 at
 <a href="../data/reconciliation/odoe_fy2024_2026/">data/reconciliation/odoe_fy2024_2026/</a>;
 single-file snapshot:
-<a href="../data/reconciliation/odoe_fy2024_2026/RRG_F9_VERIFICATION_PACKET.md">RRG_F9_VERIFICATION_PACKET.md</a>.</dd>
+<a href="../data/reconciliation/odoe_fy2024_2026/RRG_F9_VERIFICATION_PACKET.md">RRG_F9_VERIFICATION_PACKET.md</a>.
+FY2027-YTD extension register:
+<a href="../data/reconciliation/odoe_fy2027_ytd/">data/reconciliation/odoe_fy2027_ytd/</a>.</dd>
 <dt>What this does not establish</dt>
 <dd>That either figure is incorrect — the register may carry an
 intended instrument scope (e.g., vendor payments excluding
@@ -590,10 +599,26 @@ production <em>smaller</em> than the portal — not observed at OWRD or
 DSL, where productions exceeded portal totals.</dd>
 <dt>Status</dt>
 <dd>Documented; inputs, decomposition, and matching rules published.
-An instrument-scope question (which document classes the export
-covers, plus the FY2027-to-date extension the original ask included)
-is pending on the request thread as of 2026-12-16; the answer will be
-appended here.</dd>
+<b>2026-12-28 addendum:</b> the FY2027-to-date extension register
+arrived (607 rows, $8,122,763.82, invoice dates 2026-07-01 through
+2026-12-22 — invoice-date keyed; the FY2024–26 register was
+effective-date keyed, both are agency payment-date conventions). The
+portal had posted no FY2027 rows at pull time, so a same-period
+reconciliation is not yet possible for FY27 — but the gap's
+<em>mechanism</em> is now measurable without one: the FY27 file is
+the same export extended, and the classes missing from the
+FY2024–26 register stay missing (State Treasury register rows total
+$3,156.66 in FY27-YTD against the portal's ~$12.5M/yr disbursement
+class). The divergence is an instrument-scope property, not a timing
+artifact. Cumulative produced coverage FY2024 → FY2027-YTD:
+$31,556,383.49 in 4,546 register rows. The register is also
+accelerating on its own terms — the FY27 half-year total is already
+75% of FY2026's full-year register, with program-grant-shaped top
+payees (Energy Trust of Oregon $778K, Klamath Community College
+$720K, Warm Springs Power Enterprises $592K). The consolidated
+instrument-scope question — which document classes the export covers
+and where the program-disbursement channel lives — remains the open
+step on the request thread.</dd>
 </dl>
 </section>
 

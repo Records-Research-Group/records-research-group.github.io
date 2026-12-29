@@ -1,4 +1,4 @@
-ref,agency,portal_ticket,subject,filed,first_response,status_as_of_2026_12_16,fee_quoted_usd,fee_paid_usd,waiver_requested,waiver_outcome,notes
+ref,agency,portal_ticket,subject,filed,first_response,status_as_of_2026_12_28,fee_quoted_usd,fee_paid_usd,waiver_requested,waiver_outcome,notes
 RRG-01,Oregon Department of Human Services â€” Public Records Unit,,Vendor payments,2026-10-26,2026-10-26,Acknowledged/responded; petition to DA/AG filed,,0,n,n/a,
 RRG-02,Oregon Department of Human Services â€” Public Records Unit,,Provider activation records,2026-10-26,2026-10-26,Acknowledged/responded,,0,n,n/a,
 RRG-03,Oregon Department of Human Services â€” Public Records Unit,,Vendor payments,2026-10-26,,petition to DA/AG filed,,0,n,n/a,
@@ -57,7 +57,7 @@ RRG-55,PERS,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-05,Clos
 RRG-56,Public Defense Services Commission,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-57,Real Estate Agency,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-58,Revenue,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — DA/AG petition filed,,0,n,n/a,
-RRG-59,State Board Pharmacy,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-10,Produced (partial),,0,n,n/a,
+RRG-59,State Board Pharmacy,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,2026-11-10,Produced,,0,n,n/a,
 RRG-60,State Library of Oregon,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-61,Travel Information Council,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-62,Travel Oregon,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-04,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
@@ -102,12 +102,12 @@ RRG-100,Federal Bureau of Prisons,,Vendor payments (FOIA),2026-11-05,2026-11-12,
 RRG-101,Bureau of Reclamation,,Vendor payments (FOIA),2026-11-05,,Sent — awaiting response,,0,n,n/a,
 RRG-102,DEA,,Vendor payments (FOIA),2026-11-05,2026-11-05,"Misrouted — landed at DEA Registration Contact Center, Case 00594371 created — not a FOIA of",,0,n,n/a,
 RRG-103,FBI,,Vendor payments (FOIA),2026-11-05,,Sent — awaiting response,,0,n,n/a,
-RRG-104,NOAA,,Vendor payments (FOIA),2026-11-05,2026-11-06,Clarification received — NWFSC coordinator Banda asks specific-vendors/contracts/threshold scoping; searc,,0,y,granted,
+RRG-104,NOAA,,Vendor payments (FOIA),2026-11-05,2026-11-06,"Acknowledged — Banda confirms waiver visible in system, requester-category fix pending on her d",224,0,y,granted,
 RRG-105,U.S. Army Corps of Engineers,,Vendor payments (FOIA),2026-11-05,,Sent — awaiting response,,0,n,n/a,
 RRG-106,U.S. Attorney,,Vendor payments (FOIA),2026-11-05,2026-11-10,Misrouted — OIP referral FOIA-2027-00506 — records are EOUSA/USAO-DOr; refiling via MRUFOIA.,,0,n,n/a,
 RRG-107,U.S. Forest Service,,Vendor payments (FOIA),2026-11-05,2026-11-19,"Acknowledged — tracking 2027-FS-WO-01409-F; received 2026-11-09; FIFO, 20wd + possible 10d ext;",,0,y,pending,
 RRG-108,U.S. Marshals,,Vendor payments (FOIA),2026-11-05,,Sent — awaiting response,,0,n,n/a,
-RRG-109,Dept of Veterans Affairs,,Vendor payments (FOIA),2026-11-05,2026-11-20,Acknowledged — complex track; fee category letter says Educational/Non-Commercial Scientific th,,0,y,denied,
+RRG-109,Dept of Veterans Affairs,,Vendor payments (FOIA),2026-11-05,2026-11-20,"IAD CLOSED - NO RECORDS FOUND: W-CPAC + Portland VHA SCM searched Dec 9/15/17, nothing res",,0,y,denied,
 RRG-110,"Advocacy Commissions Office, Oregon",,Vendor payments (FY2024–FY2025 + FYTD),2026-11-05,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-111,"Asian & Pacific Islander Affairs, Commission on",,Vendor payments (FY2024–FY2025 + FYTD),2026-11-05,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-112,Audits Division - SOS,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-05,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
@@ -151,7 +151,7 @@ RRG-149,Lane County,,In-custody death records,,,Withdrawn (superseded by duplica
 RRG-150,Lane County,26-1042,Contract documents,2026-11-12,2026-11-13,Produced,,0,n,n/a,
 RRG-151,Lane County,26-1032,Contract documents,2026-11-10,2026-11-10,Produced,,0,n,n/a,
 RRG-152,Lane County,26-1055,ESS Navigation Center procurement file,2026-11-16,2026-11-16,Channel-switch letter,,0,n,n/a,
-RRG-153,City of Eugene,PRR-2026-948,Millrace diversion dam records,2026-11-13,2026-11-13,Produced,266.11,0,y,denied 2026-11-24,Millrace dam thread; multiple invoice lines (INV-1/INV-3) tracked on request page
+RRG-153,City of Eugene,PRR-2026-948,Millrace diversion dam records,2026-11-13,2026-11-13,Produced; item-3 withdrawn — close requested,266.11,0,y,denied 2026-11-24,Millrace dam thread; multiple invoice lines (INV-1/INV-3) tracked on request page
 RRG-154,Eugene Water & Electric Board,,Millrace diversion dam records,2026-11-13,2026-11-17,Produced,,0,y,moot,Millrace dam thread
 RRG-155,Water Resources Department,,Millrace diversion dam records,2026-11-13,2026-11-16,No responsive records (per desk) — OWRD dam-safety confirms low-head dams NOT state-regulated — no inventory/file; ,,0,n,n/a,Millrace dam thread
 RRG-156,Eugene Police Department,,EPD copper-theft case file,2026-11-16,,Sent — awaiting response,,0,n,n/a,
@@ -161,7 +161,8 @@ RRG-159,Eugene Water & Electric Board,,EWEB storm outage records,2026-11-19,2026
 RRG-160,Health Authority,,OHA ADHD claims aggregates,2026-11-19,,Sent — awaiting response,,0,n,n/a,
 RRG-161,Health Authority,,OHA BHRN Lane County grant detail,2026-11-19,,Sent — awaiting response,,0,n,n/a,
 RRG-162,Health Authority,,OHA BH provider enrollment,2026-11-19,,Sent — awaiting response,,0,n,n/a,
-RRG-163,Eugene School District 4J,,4J Medicaid/SPED claiming,2026-12-09,2026-12-16,Acknowledged — ORS 192.324(2) receipt confirmed; actual-cost charges apply beyond 30 min; detai,,0,n,n/a,
+RRG-163,Eugene School District 4J,,4J Medicaid/SPED claiming,2026-12-09,2026-12-16,Fee estimate issued,847.24,0,y,pending,
 RRG-164,"Administrative Services, Department of",,Vendor payments (FY2024–FY2025 + FYTD),2026-11-16,,Sent — awaiting response,,0,n,n/a,
 RRG-165,Lane County,26-1083,Contract documents,2026-11-19,2026-11-20,Produced,,0,y,moot,
 RRG-166,"Administrative Services, Department of",,DAS vendor-feed specification,2026-11-23,,Sent — awaiting response,,0,n,n/a,
+RRG-167,Dept of Veterans Affairs,,Vendor payments (FOIA),2026-12-21,,Sent — awaiting response,,0,n,n/a,

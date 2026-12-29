@@ -128,3 +128,26 @@ acknowledged under ORS 192.324(2); and the City of Eugene corrected a
 "3h" typo — 6h controls on millrace INV-1 ($266.11 after the 20%
 public-interest reduction). The scoreboard snapshot now dates
 2026-12-16.
+
+## 2026-12-28 update — ODOE FY27 extension (F9 addendum) + millrace item-3 close
+
+ODOE answered the FY2027-to-date extension ask with a 607-row register
+($8,122,763.82, invoice dates 2026-07-01 through 2026-12-22 —
+invoice-date keyed, stated in the packet). Cumulative produced
+coverage is now FY2024 → FY2027-YTD, $31,556,383.49 in 4,546 rows.
+The portal had no FY2027 rows posted at pull time, so a same-period
+check for FY27 isn't possible yet — but the gap's mechanism is now
+measurable without one: the FY27 file is the same export extended and
+the classes missing from the FY2024–26 register stay missing (State
+Treasury register rows total $3,156.66 against the portal's ~$12.5M/yr
+disbursement class). The divergence is an instrument-scope property,
+not a timing artifact; the consolidated scope question is the open
+step. Packet: `data/reconciliation/odoe_fy2027_ytd/`.
+
+Same mail run closed the City of Eugene millrace completeness item:
+after three narrowing rounds the City held its existence-research
+estimate at $133.06 — a count unknowable until the priced search ran —
+so the charge was declined, item 3 withdrawn, and closure of
+PRR-2026-981 requested (items 1, 2, and 4 satisfied by the November
+24 release). The fee-floor datum is recorded on the request page.
+The scoreboard snapshot now dates 2026-12-28.

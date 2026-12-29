@@ -12,8 +12,8 @@ AI_HUB = Path(r"C:\Users\jesse\Documents\PythonDev\ai-hub")
 SITE = Path(r"C:\Users\jesse\Documents\PythonDev\records-research\records-research-group.github.io")
 LEDGER = AI_HUB / "Artifacts" / "records_requests.csv"
 AGENCIES = json.loads((AI_HUB / "Artifacts" / "data" / "records_agencies.json").read_text(encoding="utf-8"))["agencies"]
-AS_OF = "2026_12_16"
-AS_OF_HUMAN = "2026-12-16"
+AS_OF = "2026_12_28"
+AS_OF_HUMAN = "2026-12-28"
 
 SUBJECT = {
     "vendor_payments": "Vendor payments", "sweep_vendor_payments": "Vendor payments (FY2024–FY2025 + FYTD)",
@@ -72,7 +72,7 @@ FIRST_FEE_TOTAL_OVERRIDE = {
 def fee(notes, rid=""):
     if rid in FIRST_FEE_TOTAL_OVERRIDE:
         return FIRST_FEE_TOTAL_OVERRIDE[rid]
-    m = re.search(r"(?:fee-quote|invoice|estimate|fee-flex|INV-?\d)[^\n$;]*\$([\d,]+\.?\d*)", notes)
+    m = re.search(r"(?:fee-quote|estimate|fee-flex|INV-?\d|invoice(?!\s*dates?\b))[^\n$;]*\$([\d,]+\.?\d*)", notes)
     if m:
         return m.group(1)
     m = re.search(r"(?:fee-quote|invoice|estimate|fee-flex|INV-?\d)[^\n;]*?~?([\d,]+\.?\d*)\s*USD", notes)
@@ -159,6 +159,8 @@ def status_of(row, notes):
         lead = "Fee estimate issued"
     else:
         lead = clean_tag(tag)
+    if row["id"] == "153" and "item 3 withdrawn" in n:
+        lead = "Produced; item-3 withdrawn — close requested"
     parts = [lead] if lead else []
     if "petition_L" in n:
         parts.append("petition to DA/AG filed")

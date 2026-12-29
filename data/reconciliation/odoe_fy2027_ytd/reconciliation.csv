@@ -1,0 +1,4 @@
+component,n,count_unit,signed_amount_usd,basis
+register_fy2027ytd_total,607,source_row,8122763.82,"agency register rows, FY2027 by Invoice Date (no Effective Date in export)"
+portal_fy2027_total,0,source_row,0,data.oregon.gov y9g9-xsxs agency=330 fiscal_year=2027 (zero rows at pull)
+register_blank_vendor_rows,1,source_row,,register rows carrying no vendor field
