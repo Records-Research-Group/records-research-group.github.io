@@ -12,8 +12,8 @@ AI_HUB = Path(r"C:\Users\jesse\Documents\PythonDev\ai-hub")
 SITE = Path(r"C:\Users\jesse\Documents\PythonDev\records-research\records-research-group.github.io")
 LEDGER = AI_HUB / "Artifacts" / "records_requests.csv"
 AGENCIES = json.loads((AI_HUB / "Artifacts" / "data" / "records_agencies.json").read_text(encoding="utf-8"))["agencies"]
-AS_OF = "2026_12_28"
-AS_OF_HUMAN = "2026-12-28"
+AS_OF = "2026_12_30"
+AS_OF_HUMAN = "2026-12-30"
 
 SUBJECT = {
     "vendor_payments": "Vendor payments", "sweep_vendor_payments": "Vendor payments (FY2024–FY2025 + FYTD)",

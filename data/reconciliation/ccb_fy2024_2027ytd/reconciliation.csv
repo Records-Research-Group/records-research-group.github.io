@@ -1,0 +1,25 @@
+component,n,count_unit,signed_amount_usd,basis
+register_fy2024_total,540,source_row,1688616.63,"agency register rows, FY by Batch Date"
+portal_fy2024_total,86,source_row,1683009.91,data.oregon.gov y9g9-xsxs agency=915 fiscal_year
+gap_fy2024_register_minus_portal,,,5606.72,register_total - portal_total
+component_fy2024_register_only_payees,94,payee_key,96223.79,payees in register extract absent from portal extract
+component_fy2024_portal_only_payees,18,payee_key,-56357.14,payees in portal extract absent from register extract
+component_fy2024_shared_net_delta,35,payee_key,-34259.93,sum(register - portal) over payee keys present in both
+register_fy2025_total,589,source_row,1898472.12,"agency register rows, FY by Batch Date"
+portal_fy2025_total,81,source_row,1854670.88,data.oregon.gov y9g9-xsxs agency=915 fiscal_year
+gap_fy2025_register_minus_portal,,,43801.24,register_total - portal_total
+component_fy2025_register_only_payees,85,payee_key,127883.29,payees in register extract absent from portal extract
+component_fy2025_portal_only_payees,15,payee_key,-12891.05,payees in portal extract absent from register extract
+component_fy2025_shared_net_delta,39,payee_key,-71191.0,sum(register - portal) over payee keys present in both
+register_fy2026_total,527,source_row,2176500.11,"agency register rows, FY by Batch Date"
+portal_fy2026_total,82,source_row,2152817.73,data.oregon.gov y9g9-xsxs agency=915 fiscal_year
+gap_fy2026_register_minus_portal,,,23682.38,register_total - portal_total
+component_fy2026_register_only_payees,55,payee_key,115157.53,payees in register extract absent from portal extract
+component_fy2026_portal_only_payees,12,payee_key,-56107.92,payees in portal extract absent from register extract
+component_fy2026_shared_net_delta,40,payee_key,-35367.23,sum(register - portal) over payee keys present in both
+register_fy2027_total,256,source_row,1198848.95,"agency register rows, FY by Batch Date"
+portal_fy2027_total,0,source_row,0,data.oregon.gov y9g9-xsxs agency=915 fiscal_year=2027 (zero rows at pull)
+gap_fy2027_register_minus_portal,,,1198848.95,register_total - portal_total
+component_fy2027_register_only_payees,66,payee_key,1198848.95,payees in register extract absent from portal extract
+component_fy2027_portal_only_payees,0,payee_key,0,payees in portal extract absent from register extract
+component_fy2027_shared_net_delta,0,payee_key,0,sum(register - portal) over payee keys present in both

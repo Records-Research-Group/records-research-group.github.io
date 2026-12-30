@@ -1,4 +1,4 @@
-ref,agency,portal_ticket,subject,filed,first_response,status_as_of_2026_12_28,fee_quoted_usd,fee_paid_usd,waiver_requested,waiver_outcome,notes
+ref,agency,portal_ticket,subject,filed,first_response,status_as_of_2026_12_30,fee_quoted_usd,fee_paid_usd,waiver_requested,waiver_outcome,notes
 RRG-01,Oregon Department of Human Services â€” Public Records Unit,,Vendor payments,2026-10-26,2026-10-26,Acknowledged/responded; petition to DA/AG filed,,0,n,n/a,
 RRG-02,Oregon Department of Human Services â€” Public Records Unit,,Provider activation records,2026-10-26,2026-10-26,Acknowledged/responded,,0,n,n/a,
 RRG-03,Oregon Department of Human Services â€” Public Records Unit,,Vendor payments,2026-10-26,,petition to DA/AG filed,,0,n,n/a,
@@ -68,7 +68,7 @@ RRG-66,Department of State Lands,,Vendor payments (FY2024–FY2025 + FYTD),2026-
 RRG-67,"Administrative Hearings, Office of",,Vendor payments (FY2024–FY2025 + FYTD),2026-11-05,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-68,"Athletic Trainers, Board of",,Vendor payments (FY2024–FY2025 + FYTD),2026-11-05,2026-11-06,Responded — Windham asks org registration state — unincorporated-association answer sent 202,,0,n,n/a,
 RRG-69,Columbia River Gorge Commission,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-05,2026-11-13,Produced,,0,n,n/a,
-RRG-70,Construction Contractors Board,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-05,2026-11-09,Fee waiver granted,112.50,0,y,granted,
+RRG-70,Construction Contractors Board,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-05,2026-11-09,Produced,112.50,0,y,granted,
 RRG-71,Criminal Justice Commission,,Vendor payments (FY2024–FY2025 + FYTD),2026-11-05,2026-11-06,Produced,,0,n,n/a,
 RRG-72,"Dentistry, Oregon Board of",,Vendor payments (FY2024–FY2025 + FYTD),2026-11-05,,Nonresponse past ORS 192.324 ack window — logged,,0,n,n/a,
 RRG-73,"Early Learning & Care, Department of",,Vendor payments (FY2024–FY2025 + FYTD),2026-11-05,2026-11-09,Produced,,0,n,n/a,
@@ -102,7 +102,7 @@ RRG-100,Federal Bureau of Prisons,,Vendor payments (FOIA),2026-11-05,2026-11-12,
 RRG-101,Bureau of Reclamation,,Vendor payments (FOIA),2026-11-05,,Sent — awaiting response,,0,n,n/a,
 RRG-102,DEA,,Vendor payments (FOIA),2026-11-05,2026-11-05,"Misrouted — landed at DEA Registration Contact Center, Case 00594371 created — not a FOIA of",,0,n,n/a,
 RRG-103,FBI,,Vendor payments (FOIA),2026-11-05,,Sent — awaiting response,,0,n,n/a,
-RRG-104,NOAA,,Vendor payments (FOIA),2026-11-05,2026-11-06,"Acknowledged — Banda confirms waiver visible in system, requester-category fix pending on her d",224,0,y,granted,
+RRG-104,NOAA,,Vendor payments (FOIA),2026-11-05,2026-11-06,"status-update: clock restarted, target 2026-01-14 first release, multi-stage review before",224,0,y,granted,
 RRG-105,U.S. Army Corps of Engineers,,Vendor payments (FOIA),2026-11-05,,Sent — awaiting response,,0,n,n/a,
 RRG-106,U.S. Attorney,,Vendor payments (FOIA),2026-11-05,2026-11-10,Misrouted — OIP referral FOIA-2027-00506 — records are EOUSA/USAO-DOr; refiling via MRUFOIA.,,0,n,n/a,
 RRG-107,U.S. Forest Service,,Vendor payments (FOIA),2026-11-05,2026-11-19,"Acknowledged — tracking 2027-FS-WO-01409-F; received 2026-11-09; FIFO, 20wd + possible 10d ext;",,0,y,pending,

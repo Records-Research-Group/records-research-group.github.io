@@ -103,6 +103,28 @@ reconciling to $1,316,558.48 exactly, both unmatched-payee lists, the
 per-vendor delta table, and the F2 person-payee lists for OWRD and
 DSL. See [reconciliation/owrd_fy2025/](reconciliation/owrd_fy2025/README.md).
 
+## `reconciliation/odoe_fy2024_2026/` and `reconciliation/odoe_fy2027_ytd/`
+
+Reproduction materials for finding F9 — ODOE produced register vs.
+portal totals (12–28% coverage; the divergence finding). FY2024–26
+packet: full register extract, portal pull (agency 330), matching
+rules, and the F9 verification packet. FY2027-YTD addendum: the
+agency's narrower extension export (607 rows, FY27 register
+accelerating; portal FY27 not yet posted). See
+[reconciliation/odoe_fy2024_2026/](reconciliation/odoe_fy2024_2026/README.md)
+and [reconciliation/odoe_fy2027_ytd/](reconciliation/odoe_fy2027_ytd/README.md).
+
+## `reconciliation/ccb_fy2024_2027ytd/`
+
+Reproduction materials for the Construction Contractors Board sweep
+production (RRG-70): the fee-waived FY2024–FY2027-YTD register
+(1,912 payment-level rows, $6.96M), a dated portal pull (agency 915,
+FY2019–FY2026), signed component totals, and both unmatched-payee
+lists. The reconciling control case to F9's divergence — and the
+second documented F1 correction path (deflection → rebuttal →
+production), the first at zero cost via the fee-waiver route. See
+[reconciliation/ccb_fy2024_2027ytd/](reconciliation/ccb_fy2024_2027ytd/README.md).
+
 ## [`petition_transmissions.csv`](petition_transmissions.csv)
 
 Send-audit transmission log for the 19 petition filings (18 identifiers
